@@ -10,20 +10,20 @@ const GithubIcon = () => (
 const projects = [
   {
     title: "عائلة الديب (Al-Deeb Family)",
-    description: "A comprehensive web platform for family networking, directory management, and sharing news/events.",
-    tech: ["Node.js", "React"],
+    description: "A comprehensive platform featuring backend API and React frontend for family management, powered by Prisma ORM.",
+    tech: ["Node.js", "React", "Prisma", "MySQL"],
     demo: "http://deeb.vehosts.com/"
   },
   {
     title: "متجر فلسطين (Palestine Store)",
-    description: "An advanced e-commerce platform with seamless inventory management, secure payments, and a responsive shopping experience.",
-    tech: ["Node.js", "Next.js"],
+    description: "An advanced e-commerce platform with a powerful admin panel, dynamic cart, order management, and a responsive Mobile-First design.",
+    tech: ["Node.js", "React", "Express", "Prisma", "Tailwind CSS"],
     demo: "https://store-palestine.vehosts.com/"
   },
   {
-    title: "قاعات مسايا (Masaea Halls)",
-    description: "A specialized booking and event management system featuring availability calendars and reservation tracking.",
-    tech: ["Node.js", "React"],
+    title: "قاعات مسايا (Masaea Booking System)",
+    description: "A lightweight booking system featuring an interactive calendar, Real-Time updates (SSE), and an integrated admin dashboard.",
+    tech: ["Node.js", "Express", "EJS", "MySQL"],
     demo: "https://masaea.vehosts.com/"
   }
 ];
