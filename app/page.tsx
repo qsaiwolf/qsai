@@ -1,69 +1,44 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+import Hero from '@/components/Hero'
+import About from '@/components/About'
+import Experience from '@/components/Experience'
+import Projects from '@/components/Projects'
+import Contact from '@/components/Contact'
 
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>
-            To get started, edit the{" "}
-            <code className={styles.code}>page.tsx</code> file.
-          </h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <main>
+      <nav style={{ 
+        position: 'fixed', 
+        top: 0, 
+        width: '100%', 
+        padding: '1.5rem 2rem', 
+        background: 'rgba(9, 10, 15, 0.8)', 
+        backdropFilter: 'blur(12px)',
+        zIndex: 100,
+        borderBottom: '1px solid var(--surface-border)'
+      }}>
+        <div className="container" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+          <div style={{ fontWeight: 'bold', fontSize: '1.5rem', letterSpacing: '-0.05em' }}>
+            Qsai<span style={{ color: 'var(--primary)' }}>.</span>
+          </div>
+          <div style={{ display: 'flex', gap: '2rem' }}>
+            <a href="#about" style={{ fontSize: '0.9rem', fontWeight: 500 }}>About</a>
+            <a href="#experience" style={{ fontSize: '0.9rem', fontWeight: 500 }}>Experience</a>
+            <a href="#projects" style={{ fontSize: '0.9rem', fontWeight: 500 }}>Projects</a>
+            <a href="#contact" style={{ fontSize: '0.9rem', fontWeight: 500 }}>Contact</a>
+          </div>
         </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
-  );
+      </nav>
+
+      <Hero />
+      <About />
+      <Experience />
+      <Projects />
+      <Contact />
+      
+      <footer style={{ textAlign: 'center', padding: '3rem 2rem', borderTop: '1px solid var(--surface-border)', color: 'var(--text-muted)' }}>
+        <p>© {new Date().getFullYear()} Qsai. Built with Next.js & Modern Aesthetics.</p>
+      </footer>
+    </main>
+  )
 }
