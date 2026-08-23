@@ -11,19 +11,19 @@ const projects = [
   {
     title: "عائلة الديب (Al-Deeb Family)",
     description: "A comprehensive web platform for family networking, directory management, and sharing news/events.",
-    tech: ["Laravel", "React", "Node.js"],
+    tech: ["Node.js", "React"],
     demo: "http://deeb.vehosts.com/"
   },
   {
     title: "متجر فلسطين (Palestine Store)",
     description: "An advanced e-commerce platform with seamless inventory management, secure payments, and a responsive shopping experience.",
-    tech: ["Next.js", "Node.js", "PostgreSQL"],
+    tech: ["Node.js", "Next.js"],
     demo: "https://store-palestine.vehosts.com/"
   },
   {
     title: "قاعات مسايا (Masaea Halls)",
     description: "A specialized booking and event management system featuring availability calendars and reservation tracking.",
-    tech: ["Laravel", "MySQL", "Tailwind CSS"],
+    tech: ["Node.js", "React"],
     demo: "https://masaea.vehosts.com/"
   }
 ];
