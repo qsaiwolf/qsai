@@ -23,9 +23,17 @@ export default function Contact() {
         </p>
 
         <div style={{ display: "flex", gap: "1.5rem", justifyContent: "center", flexWrap: "wrap" }}>
-          <a href="mailto:qsaiwolf@gmail.com" className="btn-secondary" style={{ padding: "1rem" }}>
+          <button 
+            onClick={() => {
+              navigator.clipboard.writeText("qsaiwolf@gmail.com");
+              alert("تم نسخ الإيميل بنجاح: qsaiwolf@gmail.com");
+              window.location.href = "mailto:qsaiwolf@gmail.com";
+            }} 
+            className="btn-secondary" 
+            style={{ padding: "1rem", border: "none", cursor: "pointer", fontFamily: "inherit", fontSize: "inherit", display: "flex", alignItems: "center", gap: "0.5rem" }}
+          >
             <Mail size={24} /> Email Me
-          </a>
+          </button>
           <a href="https://github.com/qsaiwolf" className="btn-secondary" style={{ padding: "1rem" }} target="_blank" rel="noopener noreferrer">
             <GithubIcon /> GitHub
           </a>

@@ -14,7 +14,7 @@ const experiences = [
     title: "Full-Stack Development",
     icon: <Layout size={24} />,
     description: "Architecting modular, highly responsive SaaS platforms. Utilizing SSR with Next.js for SEO and performance, backed by robust Node.js APIs.",
-    skills: ["Node.js", "React", "Next.js", "TypeScript", "PostgreSQL"]
+    skills: ["Node.js", "Laravel", "React", "Next.js", "TypeScript", "PostgreSQL"]
   },
   {
     title: "System Architecture",

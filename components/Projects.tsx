@@ -9,25 +9,22 @@ const GithubIcon = () => (
 
 const projects = [
   {
-    title: "Welcome UX Design",
-    description: "A highly interactive, visually stunning onboarding flow emphasizing modern user experience and conversion optimization.",
-    tech: ["React", "Framer Motion", "Next.js"],
-    github: "#",
-    demo: "#"
+    title: "عائلة الديب (Al-Deeb Family)",
+    description: "A comprehensive web platform for family networking, directory management, and sharing news/events.",
+    tech: ["Laravel", "React", "Node.js"],
+    demo: "http://deeb.vehosts.com/"
   },
   {
-    title: "VEHosts SaaS Dashboard",
-    description: "A centralized cloud management dashboard enabling users to provision servers, manage domains, and monitor resources in real-time.",
-    tech: ["Node.js", "Docker", "PostgreSQL", "React"],
-    github: "#",
-    demo: "https://qsai.vehosts.com"
+    title: "متجر فلسطين (Palestine Store)",
+    description: "An advanced e-commerce platform with seamless inventory management, secure payments, and a responsive shopping experience.",
+    tech: ["Next.js", "Node.js", "PostgreSQL"],
+    demo: "https://store-palestine.vehosts.com/"
   },
   {
-    title: "Automated CI/CD Pipeline",
-    description: "A generic, scalable GitHub Actions pipeline that automates testing, container building, and zero-downtime deployment to Kubernetes.",
-    tech: ["GitHub Actions", "Docker", "Kubernetes"],
-    github: "#",
-    demo: "#"
+    title: "قاعات مسايا (Masaea Halls)",
+    description: "A specialized booking and event management system featuring availability calendars and reservation tracking.",
+    tech: ["Laravel", "MySQL", "Tailwind CSS"],
+    demo: "https://masaea.vehosts.com/"
   }
 ];
 
@@ -65,11 +62,8 @@ export default function Projects() {
               </div>
               
               <div style={{ display: "flex", gap: "1rem", borderTop: "1px solid var(--surface-border)", paddingTop: "1.5rem" }}>
-                <a href={project.github} className="btn-secondary" style={{ flex: 1, padding: "0.5rem" }} target="_blank" rel="noopener noreferrer">
-                  <GithubIcon /> Code
-                </a>
                 <a href={project.demo} className="btn-primary" style={{ flex: 1, padding: "0.5rem" }} target="_blank" rel="noopener noreferrer">
-                  <ExternalLink size={16} /> Demo
+                  <ExternalLink size={16} /> Live Demo
                 </a>
               </div>
             </motion.div>
