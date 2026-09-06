@@ -16,11 +16,11 @@ export default function About() {
         
         <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "4rem", alignItems: "center" }}>
           <div>
-            <p style={{ fontSize: "1.1rem" }}>
-              I am a passionate software engineer with a deep focus on building scalable SaaS platforms and robust cloud infrastructure. My programming journey started early on with simple game scripting (like AMX Mod X), which ignited a lifelong passion for logic, automation, and system optimization.
+            <p style={{ fontSize: "1.1rem", marginBottom: "1rem" }}>
+              Full-Stack engineer and DevOps practitioner building production-grade SaaS platforms and cloud infrastructure. Proficient across the entire stack — React and Next.js on the frontend, Node.js, Express, and Laravel on the backend, with PostgreSQL, MySQL, and Redis for data persistence.
             </p>
             <p style={{ fontSize: "1.1rem" }}>
-              Today, my focus is on enterprise-grade solutions. Whether I'm architecting a Node.js microservice, deploying a Kubernetes cluster, or crafting a seamless React interface, my goal remains the same: delivering exceptional, high-performance software.
+              On the infrastructure side: Docker-based CI/CD pipelines, AWS deployments, Cloudflare WAF, and Linux server hardening including Anti-DDoS tooling with eBPF and iptables. I design event-driven microservice architectures and type-safe data layers via Prisma ORM, delivering high-performance systems with clean, maintainable code.
             </p>
           </div>
           

@@ -2,11 +2,14 @@ import Hero from '@/components/Hero'
 import About from '@/components/About'
 import Experience from '@/components/Experience'
 import Projects from '@/components/Projects'
+import OpenSource from '@/components/OpenSource'
 import Contact from '@/components/Contact'
+import ParticleBackground from '@/components/ParticleBackground'
 
 export default function Home() {
   return (
-    <main>
+    <main style={{ position: "relative" }}>
+      <ParticleBackground />
       <nav style={{ 
         position: 'fixed', 
         top: 0, 
@@ -25,6 +28,7 @@ export default function Home() {
             <a href="#about" style={{ fontSize: '0.9rem', fontWeight: 500 }}>About</a>
             <a href="#experience" style={{ fontSize: '0.9rem', fontWeight: 500 }}>Experience</a>
             <a href="#projects" style={{ fontSize: '0.9rem', fontWeight: 500 }}>Projects</a>
+            <a href="#open-source" style={{ fontSize: '0.9rem', fontWeight: 500 }}>Open Source</a>
             <a href="#contact" style={{ fontSize: '0.9rem', fontWeight: 500 }}>Contact</a>
           </div>
         </div>
@@ -34,6 +38,7 @@ export default function Home() {
       <About />
       <Experience />
       <Projects />
+      <OpenSource />
       <Contact />
       
       <footer style={{ textAlign: 'center', padding: '3rem 2rem', borderTop: '1px solid var(--surface-border)', color: 'var(--text-muted)' }}>

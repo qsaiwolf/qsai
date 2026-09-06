@@ -7,20 +7,20 @@ const experiences = [
   {
     title: "DevOps & Infrastructure",
     icon: <GitMerge size={24} />,
-    description: "Designing self-healing, scalable CI/CD pipelines. Managing containerized environments via Kubernetes and Docker. Ensuring zero-downtime deployments and high availability.",
-    skills: ["Docker", "Kubernetes", "GitHub Actions", "AWS", "Linux"]
+    description: "Self-healing CI/CD pipelines, containerized environments, zero-downtime deployments and high availability.",
+    skills: ["Docker", "GitHub Actions", "AWS", "Linux", "Cloudflare WAF", "eBPF / iptables", "SSL / Certbot"]
   },
   {
     title: "Full-Stack Development",
     icon: <Layout size={24} />,
-    description: "Architecting modular, highly responsive SaaS platforms. Utilizing SSR with Next.js for SEO and performance, backed by robust Node.js APIs.",
-    skills: ["Node.js", "Laravel", "React", "Next.js", "TypeScript", "PostgreSQL"]
+    description: "Modular SaaS platforms with SSR for SEO and performance, backed by robust Node.js & Laravel APIs.",
+    skills: ["Node.js", "Laravel", "React", "Next.js", "TypeScript", "Tailwind CSS", "EJS"]
   },
   {
     title: "System Architecture",
     icon: <Workflow size={24} />,
-    description: "Structuring microservices and event-driven architectures to handle complex business logic while maintaining clean, testable codebases.",
-    skills: ["Microservices", "System Design", "Redis", "REST APIs", "GraphQL"]
+    description: "Microservices and event-driven architectures for complex business logic with clean, testable codebases.",
+    skills: ["Microservices", "System Design", "Redis", "GraphQL", "REST APIs", "PostgreSQL", "Prisma ORM", "MySQL"]
   }
 ];
 
