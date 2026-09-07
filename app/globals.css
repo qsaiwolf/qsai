@@ -1,7 +1,5 @@
 /* Pure CSS Design System */
 
-/* We are not using Tailwind effectively based on guidelines, but Next.js adds these if not careful. I removed tailwind, so these shouldn't be here. Let's just write pure CSS. */
-
 :root {
   --background: #090a0f;
   --surface: rgba(255, 255, 255, 0.03);
@@ -22,6 +20,11 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 body {
@@ -55,11 +58,20 @@ p {
   margin-bottom: 1rem;
 }
 
-/* Utilities */
+/* ──────────────────────────────────────
+   Utilities
+────────────────────────────────────── */
+
 .container {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 0 2rem;
+  padding: 0 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .container {
+    padding: 0 2rem;
+  }
 }
 
 .glass-panel {
@@ -68,8 +80,14 @@ p {
   -webkit-backdrop-filter: blur(12px);
   border: 1px solid var(--surface-border);
   border-radius: var(--radius);
-  padding: 2rem;
+  padding: 1.5rem;
   transition: var(--transition);
+}
+
+@media (min-width: 640px) {
+  .glass-panel {
+    padding: 2rem;
+  }
 }
 
 .glass-panel:hover {
@@ -94,12 +112,21 @@ p {
   background: linear-gradient(135deg, var(--primary), #00a2ff);
   color: #000;
   font-weight: 600;
-  padding: 0.8rem 1.5rem;
+  padding: 0.75rem 1.25rem;
   border-radius: 8px;
   border: none;
   cursor: pointer;
   transition: var(--transition);
   box-shadow: 0 0 15px var(--primary-glow);
+  font-size: 0.95rem;
+  white-space: nowrap;
+}
+
+@media (min-width: 640px) {
+  .btn-primary {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+  }
 }
 
 .btn-primary:hover {
@@ -115,11 +142,20 @@ p {
   background: transparent;
   color: var(--text-primary);
   font-weight: 500;
-  padding: 0.8rem 1.5rem;
+  padding: 0.75rem 1.25rem;
   border-radius: 8px;
   border: 1px solid var(--surface-border);
   cursor: pointer;
   transition: var(--transition);
+  font-size: 0.95rem;
+  white-space: nowrap;
+}
+
+@media (min-width: 640px) {
+  .btn-secondary {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+  }
 }
 
 .btn-secondary:hover {
@@ -128,24 +164,88 @@ p {
 }
 
 .section-title {
-  font-size: 2.5rem;
-  margin-bottom: 3rem;
+  font-size: clamp(1.75rem, 5vw, 2.5rem);
+  margin-bottom: 2rem;
   text-align: center;
+}
+
+@media (min-width: 640px) {
+  .section-title {
+    margin-bottom: 3rem;
+  }
 }
 
 .grid-layout {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 2rem;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .grid-layout {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+  }
 }
 
 .badge {
   display: inline-block;
-  padding: 0.25rem 0.75rem;
+  padding: 0.2rem 0.6rem;
   border-radius: 9999px;
   background: rgba(0, 240, 255, 0.1);
   color: var(--primary);
-  font-size: 0.85rem;
+  font-size: 0.78rem;
   font-weight: 500;
   border: 1px solid rgba(0, 240, 255, 0.2);
+}
+
+@media (min-width: 640px) {
+  .badge {
+    padding: 0.25rem 0.75rem;
+    font-size: 0.85rem;
+  }
+}
+
+/* ──────────────────────────────────────
+   Navbar
+────────────────────────────────────── */
+
+@media (max-width: 768px) {
+  .desktop-menu {
+    display: none !important;
+  }
+  .mobile-menu-btn {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem;
+    border-radius: 8px;
+    touch-action: manipulation;
+  }
+}
+
+.nav-link {
+  color: var(--text-primary);
+  text-decoration: none;
+  transition: var(--transition);
+}
+.nav-link:hover {
+  color: var(--primary);
+}
+
+/* ──────────────────────────────────────
+   Touch-friendly tap targets
+────────────────────────────────────── */
+
+@media (max-width: 768px) {
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    min-height: 48px;
+    touch-action: manipulation;
+  }
 }

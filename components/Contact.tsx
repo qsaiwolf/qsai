@@ -1,41 +1,103 @@
 "use client";
 
+import { useState } from "react";
 import { motion } from "framer-motion";
 import { Mail } from "lucide-react";
-
-const GithubIcon = () => (
-  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
-);
-
+import GithubIcon from "./icons/GithubIcon";
+import Toast from "./ui/Toast";
 
 export default function Contact() {
+  const [showToast, setShowToast] = useState(false);
+
+  const handleCopyEmail = () => {
+    navigator.clipboard.writeText("qsaiwolf@gmail.com");
+    setShowToast(true);
+    setTimeout(() => setShowToast(false), 2000);
+    window.location.href = "mailto:qsaiwolf@gmail.com";
+  };
+
   return (
-    <section id="contact" className="container" style={{ padding: "8rem 2rem", textAlign: "center" }}>
+    <section id="contact" className="container contact-section">
+      <style>{`
+        .contact-section {
+          padding: 5rem 1.25rem;
+          text-align: center;
+          position: relative;
+        }
+
+        @media (min-width: 640px) {
+          .contact-section {
+            padding: 8rem 2rem;
+          }
+        }
+
+        .contact-desc {
+          max-width: 560px;
+          margin: 0 auto 2.5rem auto;
+          font-size: clamp(0.95rem, 2.5vw, 1.2rem);
+          color: var(--text-muted);
+        }
+
+        .contact-actions {
+          display: flex;
+          gap: 1rem;
+          justify-content: center;
+          flex-wrap: wrap;
+        }
+
+        .contact-actions .btn-secondary {
+          flex: 1 1 160px;
+          max-width: 220px;
+        }
+
+        @media (min-width: 480px) {
+          .contact-actions .btn-secondary {
+            flex: 0 0 auto;
+          }
+        }
+
+        .kbd-hint {
+          margin-left: 0.5rem;
+          padding: 0.15rem 0.4rem;
+          background: var(--surface);
+          border-radius: 4px;
+          font-size: 0.75rem;
+          color: var(--text-muted);
+          border: 1px solid var(--surface-border);
+        }
+      `}</style>
+
+      <Toast show={showToast} message="تم نسخ الإيميل بنجاح!" />
+
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 0.5 }}
       >
-        <h2 className="section-title">Let's Connect</h2>
-        <p style={{ maxWidth: "600px", margin: "0 auto 3rem auto", fontSize: "1.2rem" }}>
-          I'm always open to discussing new projects, creative ideas or opportunities to be part of your visions. Let's build something amazing together.
+        <h2 className="section-title">Let&apos;s Connect</h2>
+        <p className="contact-desc">
+          I&apos;m always open to discussing new projects, creative ideas or opportunities to be part of your visions. Let&apos;s build something amazing together.
         </p>
 
-        <div style={{ display: "flex", gap: "1.5rem", justifyContent: "center", flexWrap: "wrap" }}>
-          <button 
-            onClick={() => {
-              navigator.clipboard.writeText("qsaiwolf@gmail.com");
-              alert("تم نسخ الإيميل بنجاح: qsaiwolf@gmail.com");
-              window.location.href = "mailto:qsaiwolf@gmail.com";
-            }} 
-            className="btn-secondary" 
-            style={{ padding: "1rem", border: "none", cursor: "pointer", fontFamily: "inherit", fontSize: "inherit", display: "flex", alignItems: "center", gap: "0.5rem" }}
+        <div className="contact-actions">
+          <button
+            onClick={handleCopyEmail}
+            className="btn-secondary"
+            style={{ cursor: "pointer", fontFamily: "inherit", fontSize: "inherit" }}
           >
-            <Mail size={24} /> Email Me
+            <Mail size={20} />
+            Email Me
+            <span className="kbd-hint">/</span>
           </button>
-          <a href="https://github.com/qsaiwolf" className="btn-secondary" style={{ padding: "1rem" }} target="_blank" rel="noopener noreferrer">
-            <GithubIcon /> GitHub
+          <a
+            href="https://github.com/qsaiwolf"
+            className="btn-secondary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <GithubIcon size={20} />
+            GitHub
           </a>
         </div>
       </motion.div>

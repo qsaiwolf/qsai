@@ -6,8 +6,22 @@ const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
 const outfit = Outfit({ subsets: ['latin'], variable: '--font-outfit' })
 
 export const metadata: Metadata = {
-  title: 'Qsai | Full-Stack & DevOps Engineer',
+  title: 'Qsai Al-Deeb | Full-Stack & DevOps Architect',
   description: 'Personal portfolio highlighting modern web development, DevOps pipelines, and robust backend engineering.',
+  openGraph: {
+    title: 'Qsai Al-Deeb | Full-Stack & DevOps Architect',
+    description: 'Personal portfolio highlighting modern web development, DevOps pipelines, and robust backend engineering.',
+    url: 'https://qsai.vehosts.com',
+    siteName: 'Qsai Al-Deeb Portfolio',
+    locale: 'en_US',
+    type: 'website',
+  },
+}
+
+export const viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  maximumScale: 5,
 }
 
 export default function RootLayout({
@@ -16,7 +30,7 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en" className={`${inter.variable} ${outfit.variable}`}>
+    <html lang="en" className={`${inter.variable} ${outfit.variable}`} style={{ scrollBehavior: 'smooth' }}>
       <body>{children}</body>
     </html>
   )

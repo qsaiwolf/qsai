@@ -1,14 +1,14 @@
 "use client";
 
-
+import { useCallback } from "react";
 import Particles, { ParticlesProvider } from "@tsparticles/react";
 import { loadSlim } from "@tsparticles/slim";
 import type { Engine } from "@tsparticles/engine";
 
 export default function ParticleBackground() {
-  const init = async (engine: Engine) => {
+  const init = useCallback(async (engine: Engine) => {
     await loadSlim(engine);
-  };
+  }, []);
 
   return (
     <div style={{ position: "fixed", top: 0, left: 0, width: "100%", height: "100%", zIndex: -1 }}>
