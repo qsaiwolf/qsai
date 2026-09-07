@@ -9,10 +9,12 @@ import OpenSource from '@/components/OpenSource'
 import Contact from '@/components/Contact'
 import KeyboardShortcuts from '@/components/KeyboardShortcuts'
 import ParticleBackground from '@/components/ParticleBackground'
+import Preloader from '@/components/Preloader'
 
 export default function Home() {
   return (
     <main style={{ position: "relative" }}>
+      <Preloader />
       <ParticleBackground />
       <KeyboardShortcuts />
       <Navbar />
