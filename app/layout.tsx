@@ -6,6 +6,7 @@ const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
 const outfit = Outfit({ subsets: ['latin'], variable: '--font-outfit' })
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://qsai.vehosts.com'),
   title: 'Qsai Al-Deeb | Full-Stack & DevOps Architect',
   description: 'Personal portfolio highlighting modern web development, DevOps pipelines, and robust backend engineering.',
   openGraph: {
@@ -15,6 +16,11 @@ export const metadata: Metadata = {
     siteName: 'Qsai Al-Deeb Portfolio',
     locale: 'en_US',
     type: 'website',
+  },
+  twitter: {
+    card: 'summary',
+    title: 'Qsai Al-Deeb | Full-Stack & DevOps Architect',
+    description: 'Personal portfolio highlighting modern web development, DevOps pipelines, and robust backend engineering.',
   },
 }
 
