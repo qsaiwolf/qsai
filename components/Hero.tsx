@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { Rocket, Globe, Phone, FileDown } from "lucide-react";
 import GithubIcon from "./icons/GithubIcon";
+import WhatsappIcon from "./icons/WhatsappIcon";
 
 export default function Hero() {
   return (
@@ -114,6 +115,9 @@ export default function Hero() {
         </p>
 
         <div className="hero-links">
+          <a href="https://wa.me/970594543169" target="_blank" rel="noopener noreferrer" className="hero-link">
+            <WhatsappIcon size={16} /> WhatsApp
+          </a>
           <a href="tel:+970594543169" className="hero-link">
             <Phone size={15} /> +970 594 543 169
           </a>

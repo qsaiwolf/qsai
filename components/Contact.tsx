@@ -4,6 +4,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { Mail } from "lucide-react";
 import GithubIcon from "./icons/GithubIcon";
+import WhatsappIcon from "./icons/WhatsappIcon";
 import Toast from "./ui/Toast";
 
 export default function Contact() {
@@ -45,12 +46,14 @@ export default function Contact() {
           flex-wrap: wrap;
         }
 
+        .contact-actions .btn-primary,
         .contact-actions .btn-secondary {
           flex: 1 1 160px;
           max-width: 220px;
         }
 
         @media (min-width: 480px) {
+          .contact-actions .btn-primary,
           .contact-actions .btn-secondary {
             flex: 0 0 auto;
           }
@@ -81,6 +84,16 @@ export default function Contact() {
         </p>
 
         <div className="contact-actions">
+          <a
+            href="https://wa.me/970594543169"
+            className="btn-primary"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ textDecoration: "none" }}
+          >
+            <WhatsappIcon size={20} />
+            WhatsApp
+          </a>
           <button
             onClick={handleCopyEmail}
             className="btn-secondary"
