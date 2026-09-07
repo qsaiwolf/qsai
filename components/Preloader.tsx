@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useCallback, useSyncExternalStore } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const commands = [
@@ -11,15 +11,40 @@ const commands = [
   { text: "🚀 System deployed! Launching experience...", color: "#38bdf8" },
 ];
 
+function subscribe(callback: () => void) {
+  window.addEventListener("storage", callback);
+  return () => window.removeEventListener("storage", callback);
+}
+
+function getClientSnapshot() {
+  try {
+    return sessionStorage.getItem("qsai_intro_seen") === "true";
+  } catch {
+    return false;
+  }
+}
+
+function getServerSnapshot() {
+  return false;
+}
+
 export default function Preloader() {
+  const hasSeen = useSyncExternalStore(subscribe, getClientSnapshot, getServerSnapshot);
   const [visible, setVisible] = useState(true);
   const [completedLines, setCompletedLines] = useState<number>(0);
 
+  const handleComplete = useCallback(() => {
+    try {
+      sessionStorage.setItem("qsai_intro_seen", "true");
+    } catch {
+      // ignore
+    }
+    document.body.style.overflow = "auto";
+    setVisible(false);
+  }, []);
+
   useEffect(() => {
-    // Check if user already saw the intro in this session
-    const hasSeen = sessionStorage.getItem("qsai_intro_seen");
     if (hasSeen) {
-      setVisible(false);
       return;
     }
 
@@ -33,12 +58,7 @@ export default function Preloader() {
     timers.push(setTimeout(() => setCompletedLines(3), 1100));
     timers.push(setTimeout(() => setCompletedLines(4), 1600));
     timers.push(setTimeout(() => setCompletedLines(5), 2100));
-
-    // Finish intro at 2.6s
-    const exitTimer = setTimeout(() => {
-      handleComplete();
-    }, 2700);
-    timers.push(exitTimer);
+    timers.push(setTimeout(handleComplete, 2700));
 
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
@@ -52,13 +72,11 @@ export default function Preloader() {
       window.removeEventListener("keydown", handleKeyDown);
       document.body.style.overflow = "auto";
     };
-  }, []);
+  }, [hasSeen, handleComplete]);
 
-  const handleComplete = () => {
-    sessionStorage.setItem("qsai_intro_seen", "true");
-    document.body.style.overflow = "auto";
-    setVisible(false);
-  };
+  if (hasSeen) {
+    return null;
+  }
 
   return (
     <AnimatePresence>
