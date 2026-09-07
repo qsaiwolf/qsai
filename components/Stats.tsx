@@ -29,7 +29,6 @@ export default function Stats() {
     { label: "Years Experience", value: 4, suffix: "+" },
     { label: "Projects Completed", value: 30, suffix: "+" },
     { label: "Happy Clients", value: 15, suffix: "+" },
-    { label: "Cups of Coffee", value: 999, suffix: "+" },
   ];
 
   return (
@@ -54,7 +53,7 @@ export default function Stats() {
 
         @media (min-width: 640px) {
           .stats-grid {
-            grid-template-columns: repeat(4, 1fr);
+            grid-template-columns: repeat(3, 1fr);
             gap: 3rem;
           }
         }
