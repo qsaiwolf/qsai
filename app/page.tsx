@@ -7,6 +7,7 @@ import Experience from '@/components/Experience'
 import Projects from '@/components/Projects'
 import OpenSource from '@/components/OpenSource'
 import Contact from '@/components/Contact'
+import Footer from '@/components/Footer'
 import KeyboardShortcuts from '@/components/KeyboardShortcuts'
 import ParticleBackground from '@/components/ParticleBackground'
 import Preloader from '@/components/Preloader'
@@ -28,9 +29,7 @@ export default function Home() {
       <OpenSource />
       <Contact />
       
-      <footer style={{ textAlign: 'center', padding: 'clamp(1.5rem, 4vw, 3rem) 1.25rem', borderTop: '1px solid var(--surface-border)', color: 'var(--text-muted)', fontSize: 'clamp(0.8rem, 2vw, 0.95rem)' }}>
-        <p>© {new Date().getFullYear()} Qsai. Built with Next.js &amp; Modern Aesthetics.</p>
-      </footer>
+      <Footer />
     </main>
   )
 }

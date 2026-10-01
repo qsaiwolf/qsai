@@ -25,11 +25,12 @@ export default function Navbar() {
   }, []);
 
   const navLinks = [
-    { name: "About", href: "#about" },
-    { name: "Experience", href: "#experience" },
-    { name: "Projects", href: "#projects" },
-    { name: "Open Source", href: "#open-source" },
-    { name: "Contact", href: "#contact" },
+    { name: "About", href: "/#about" },
+    { name: "Experience", href: "/#experience" },
+    { name: "Projects", href: "/#projects" },
+    { name: "Open Source", href: "/#open-source" },
+    { name: "Contact", href: "/#contact" },
+    { name: "CV", href: "/cv" },
   ];
 
   return (
@@ -181,9 +182,9 @@ export default function Navbar() {
         }}
       >
         <div className="navbar-inner">
-          <div className="navbar-logo">
+          <a href="/" className="navbar-logo" style={{ textDecoration: 'none', color: 'inherit' }}>
             Qsai<span style={{ color: 'var(--primary)' }}>.</span>
-          </div>
+          </a>
 
           <div className="desktop-menu">
             {navLinks.map((link) => (

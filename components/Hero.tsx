@@ -136,7 +136,7 @@ export default function Hero() {
           >
             <Rocket size={18} /> View Projects
           </button>
-          <a href="/cv.pdf" download className="btn-secondary" style={{ textDecoration: 'none' }}>
+          <a href="/cv.pdf" download="Qsai_Al-Deeb_CV.pdf" className="btn-secondary" style={{ textDecoration: 'none' }}>
             <FileDown size={18} /> Download CV
           </a>
         </div>
