@@ -565,14 +565,14 @@ const htmlContent = `<!DOCTYPE html>
         <div class="project-block featured">
           <div class="entry-head">
             <span class="entry-title">PathoLens &mdash; Medical Imaging Atlas, 3D Anatomy Studio &amp; Diagnostic Platform <span class="tag-pill">Monorepo</span></span>
-            <span class="entry-meta">83 commits &middot; 23 test files</span>
+            <span class="entry-meta">83 commits &middot; 23 test files &middot; Private</span>
           </div>
           <div class="tech-line">Fastify 5 &middot; Next.js 15 &middot; React 19 &middot; Expo 53/RN 0.79 &middot; Prisma/MySQL 8 &middot; Redis 7 &middot; Three.js/R3F &middot; Konva &middot; Turborepo &middot; R2/MinIO</div>
           <ul class="bullets">
             <li><strong>Architecture:</strong> Built a pnpm + Turborepo monorepo unifying 3 apps (<code>api</code>, <code>web</code>, <code>mobile</code>) and 4 shared packages (<code>domain</code>, <code>i18n</code>, <code>tokens</code>, <code>validation</code>) across 14 bounded API modules with interactive Swagger/Scalar OpenAPI docs and a single-port production launcher.</li>
             <li><strong>2D Diagnostic Viewer &amp; 3D Anatomy Studio:</strong> Implemented progressive BlurHash-to-2560px WebP imaging with live Window/Level, invert/flip/rotate, bone-scale calibration, and side-by-side comparison, plus a Three.js / React Three Fiber studio using Draco-compressed Z-Anatomy GLB chunks, <code>three-mesh-bvh</code>, dissection cutaways, focal pathology overlays, and 3D calipers.</li>
             <li><strong>DICOM PS3.15 De-Identification &amp; Editorial Gate:</strong> Engineered metadata stripping (<code>dicom-parser</code>), burned-in text OCR screening (<code>tesseract.js</code>), hard <code>0x00</code> pixel redaction preserving L/R markers, Konva 0&ndash;1 vector annotations, TipTap bilingual authoring, bulk CSV+ZIP intake, and a code-enforced <code>REVIEWER != author</code> publish workflow.</li>
-            <li><strong>Active Learning, Offline &amp; Security:</strong> Built a server-authoritative quiz runner (4 question types) driven by the 3-component FSRS spaced-repetition model, selective offline body-system packs (OPFS/IndexedDB/SW on web; <code>expo-sqlite</code> on mobile), PDF/QR exports (<code>pdf-lib</code>), pluggable runtime drivers (MySQL/JSON, Redis/LRU, S3/local), and CI-checked EN/AR RTL parity. <a class="inline-link" href="https://github.com/qsaiwolf/pathoLens">GitHub &nearr;</a></li>
+            <li><strong>Active Learning, Offline &amp; Security:</strong> Built a server-authoritative quiz runner (4 question types) driven by the 3-component FSRS spaced-repetition model, selective offline body-system packs (OPFS/IndexedDB/SW on web; <code>expo-sqlite</code> on mobile), PDF/QR exports (<code>pdf-lib</code>), pluggable runtime drivers (MySQL/JSON, Redis/LRU, S3/local), and CI-checked EN/AR RTL parity.</li>
           </ul>
         </div>
       </section>
@@ -600,51 +600,51 @@ const htmlContent = `<!DOCTYPE html>
         <div class="project-block featured">
           <div class="entry-head">
             <span class="entry-title">Slender Theme Suite &mdash; Commercial Enterprise OS for Pterodactyl Panel <span class="tag-pill">Commercial</span></span>
-            <span class="entry-meta">92 commits &middot; 48 locales</span>
+            <span class="entry-meta">92 commits &middot; 48 locales &middot; Private</span>
           </div>
           <div class="tech-line">Laravel / PHP 8.1&ndash;8.4 &middot; React &middot; TypeScript &middot; Blade &middot; AdminLTE &middot; Cloudflare DNS &middot; Web Audio &middot; MySQL &middot; Logical RTL</div>
           <ul class="bullets">
             <li><strong>5-in-1 Dual-Mode UI Engine:</strong> Built 5 signature themes (Nebula, Forge, Prism, Viper, Eclipse) with tailored Dark and Light formulations, 8 accent palettes plus custom HEX tokens, 9 canvas/shader login animations, a live <code>/admin/uiux</code> customizer with JSON preset import/export, and full AdminLTE + branded HTTP error page overhaul.</li>
             <li><strong>Authentication, RBAC &amp; Forensic Security:</strong> Implemented native Email 2FA, TOTP + QR setup, trusted devices, recovery codes, Artisan recovery CLI, Discord OAuth2 with a permanent identity registry graveyard, signed email verification, granular Admin RBAC with user overrides, custom subuser role presets, constant-time SFTP auth checks, and dual-layer forensic audit logging (DB + <code>LOCK_EX</code> flat file) with 0&ndash;100 heuristic risk scoring.</li>
             <li><strong>Hosting Automation &amp; Game Operations:</strong> Delivered Tactical Console 2.0 (procedural Web Audio alerts, offline command queue, crash detector, Zen mode), Cloudflare DNS subdomain manager (A/SRV + orphan pruning CLI), multi-game live player manager (Minecraft, Rust, FiveM, Source), server expiration/auto-suspend/renewal pipelines, SMTP email campaign engine, 12-addon marketplace, XSS-hardened custom pages with nonce CSP, and cryptographic integrity verifier (<code>slender:verify</code>).</li>
-            <li><strong>Localization &amp; Accessibility:</strong> Synchronized 48 languages (including AR, FA, HE, UR native RTL) across React JSON and PHP AdminLTE catalogs with automated <code style="white-space: nowrap;">php -l</code> validation, logical CSS properties, mobile syntax coding toolbar, and WCAG AA contrast tokens. <a class="inline-link" href="https://github.com/qsaiwolf/slender-theme">GitHub &nearr;</a></li>
+            <li><strong>Localization &amp; Accessibility:</strong> Synchronized 48 languages (including AR, FA, HE, UR native RTL) across React JSON and PHP AdminLTE catalogs with automated <code style="white-space: nowrap;">php -l</code> validation, logical CSS properties, mobile syntax coding toolbar, and WCAG AA contrast tokens.</li>
           </ul>
         </div>
 
         <div class="project-block featured">
           <div class="entry-head">
             <span class="entry-title">Athar Oman &mdash; Heritage Tourism, Multi-DB &amp; Security Platform <span class="tag-pill">225 Tests</span></span>
-            <span class="entry-meta">40 commits &middot; 23 test files</span>
+            <span class="entry-meta">40 commits &middot; 23 test files &middot; Private</span>
           </div>
           <div class="tech-line">Next.js 15 &middot; React 19 &middot; TypeScript &middot; Tailwind v4 &middot; Zustand &middot; SQLite / PostGIS / MySQL 8 Spatial &middot; Vitest &middot; Native SMTP</div>
           <ul class="bullets">
             <li><strong>Multi-Database Clean Architecture:</strong> Engineered 53 RESTful API v1 route handlers, an interactive SVG map across 11 governorates and 13 villages, Haversine impact/carbon calculator, trip planner, offline emergency view, and swappable repository adapters for SQLite, PostgreSQL PostGIS (<code>ST_DWithin</code>/GIST), MySQL 8.0 Spatial, and In-Memory CI mode.</li>
             <li><strong>12-Pillar QW Security Suite &amp; Zero-Dependency SMTP:</strong> Built <code>scrypt</code> password hashing with bounded queue and memory clearing, RFC 6238 TOTP + HMAC-SHA256 OTP, AES-256-GCM trusted-device cookies, <code>tokenVersion</code> instant revocation, Sudo Mode, CSRF, dual IP/identifier rate limiting, and a native RFC 5321/5322 TCP/TLS SMTP client with bilingual HTML templates.</li>
-            <li><strong>Verification &amp; Self-Healing Launcher:</strong> Covered by 23 Vitest files (225 test cases) and GitHub Actions CI. Built a single-file <code>start.js</code> launcher with automatic <code>.env</code> 256-bit secret generation, SHA-256 lockfile checks, migrations, memory-capped builds, and graceful shutdown for Pterodactyl. <a class="inline-link" href="https://github.com/qsaiwolf/ather_oman">GitHub &nearr;</a></li>
+            <li><strong>Verification &amp; Self-Healing Launcher:</strong> Covered by 23 Vitest files (225 test cases) and GitHub Actions CI. Built a single-file <code>start.js</code> launcher with automatic <code>.env</code> 256-bit secret generation, SHA-256 lockfile checks, migrations, memory-capped builds, and graceful shutdown for Pterodactyl.</li>
           </ul>
         </div>
 
         <div class="project-block">
           <div class="entry-head">
             <span class="entry-title">Masaea Booking System &mdash; Real-Time Event Hall Reservation Platform</span>
-            <span class="entry-meta">67 commits &middot; Live</span>
+            <span class="entry-meta">67 commits &middot; Private</span>
           </div>
           <div class="tech-line">Node.js &middot; Express 4 &middot; EJS &middot; Tailwind CSS v4 &middot; MySQL 8 / JSON Adapter &middot; SSE &middot; node-cron &middot; Helmet / CSRF / Winston</div>
           <ul class="bullets">
             <li>Built interactive annual/monthly availability calendar with flexible slot modes (full day, evening, morning, custom hours), real-time push updates via Server-Sent Events (SSE), and automatic 24-hour negotiation timeout cleanup via <code>node-cron</code>.</li>
-            <li>Added UUID v4 WhatsApp confirmation magic links, smart phone number normalization, conflict resolution UI, mandatory first-login admin password rotation, audit logs schema, UTF-8 Arabic CSV/Excel exports, rate limiting, CSRF, and dual JSON/MySQL storage adapters. <a class="inline-link" href="https://masaea.vehosts.com">Live &nearr;</a> <a class="inline-link" href="https://github.com/qsaiwolf/masaea">GitHub &nearr;</a></li>
+            <li>Added UUID v4 WhatsApp confirmation magic links, smart phone number normalization, conflict resolution UI, mandatory first-login admin password rotation, audit logs schema, UTF-8 Arabic CSV/Excel exports, rate limiting, CSRF, and dual JSON/MySQL storage adapters. <a class="inline-link" href="https://masaea.vehosts.com">Live &nearr;</a></li>
           </ul>
         </div>
 
         <div class="project-block">
           <div class="entry-head">
             <span class="entry-title">VeHosts Bot &amp; Hosting Management Platform</span>
-            <span class="entry-meta">Turborepo Monorepo</span>
+            <span class="entry-meta">Turborepo Monorepo &middot; Private</span>
           </div>
           <div class="tech-line">TypeScript &middot; Next.js &middot; Tailwind CSS &middot; discord.js &middot; Prisma &middot; PostgreSQL &middot; Pterodactyl API</div>
           <ul class="bullets">
             <li>Unified a Discord automation bot and Next.js admin dashboard in a Turborepo monorepo with shared <code>database</code>, <code>pterodactyl</code>, <code>mailer</code>, and <code>logger</code> packages.</li>
-            <li>Automated server provisioning, suspend/unsuspend, extend, revoke, and live owner power controls (start/restart/stop) via Pterodactyl API, alongside support tickets with full transcripts, autoresponders (EXACT/CONTAINS/STARTS_WITH), Markdown templates, giveaways, and Discord audit logs. <a class="inline-link" href="https://github.com/qsaiwolf/vehjosts-bot-sys">GitHub &nearr;</a></li>
+            <li>Automated server provisioning, suspend/unsuspend, extend, revoke, and live owner power controls (start/restart/stop) via Pterodactyl API, alongside support tickets with full transcripts, autoresponders (EXACT/CONTAINS/STARTS_WITH), Markdown templates, giveaways, and Discord audit logs.</li>
           </ul>
         </div>
 
@@ -698,16 +698,16 @@ const htmlContent = `<!DOCTYPE html>
           </div>
           <div class="compact-card">
             <div class="entry-head">
-              <span class="entry-title">Tower Wars (Roblox) <a class="inline-link" href="https://github.com/qsaiwolf/roblox-town">GitHub &nearr;</a></span>
-              <span class="entry-meta">148 Luau files</span>
+              <span class="entry-title">Tower Wars (Roblox)</span>
+              <span class="entry-meta">148 Luau files &middot; Private</span>
             </div>
             <div class="tech-line">Luau &middot; Procedural UI &middot; Python QA &middot; 15 Locales</div>
             <p>Competitive tower-defense game featuring the procedural Citadel Obsidian UI system (zero external UI images), 15-language RTL parity, bot AI abilities, automated layout/overlap verification scripts, and Stylua/Selene CI standards.</p>
           </div>
           <div class="compact-card">
             <div class="entry-head">
-              <span class="entry-title">decompiler-amxx (Lysis-Java Fork) <a class="inline-link" href="https://github.com/qsaiwolf/decompiler-amxx">GitHub &nearr;</a></span>
-              <span class="entry-meta">Bytecode RE</span>
+              <span class="entry-title">decompiler-amxx (Lysis-Java Fork)</span>
+              <span class="entry-meta">Bytecode RE &middot; Private</span>
             </div>
             <div class="tech-line">Java &middot; Gradle &middot; SourcePawn / AMX Mod X</div>
             <p>Improved Java decompiler supporting dynamic array opcodes, tampered section-name tables, complex boolean logic chains, multidimensional/string arrays, float operators, and AMX Mod X plugin inspection.</p>
