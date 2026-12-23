@@ -705,12 +705,12 @@ const htmlContent = `<!DOCTYPE html>
         <div class="compact-grid" style="margin-bottom: 0;">
           <div class="compact-card">
             <div class="entry-head">
-              <span class="entry-title">skill-ai &mdash; AI Agent Skills Library <a class="inline-link" href="https://github.com/qsaiwolf/skill-ai">GitHub &nearr;</a></span>
-              <span class="entry-meta">10,365 Skills &middot; 15 Domains</span>
+              <span class="entry-title">skill-ai &mdash; Skills Library <a class="inline-link" href="https://github.com/qsaiwolf/skill-ai">GitHub &nearr;</a></span>
+              <span class="entry-meta">10,365 Skills &middot; 15 Categories</span>
             </div>
             <div class="value-line">One audited FTS5 catalog replacing unvetted scattered agent scripts.</div>
             <div class="tech-line">Python &middot; SQLite FTS5 &middot; Node CLI &middot; Supply-Chain Audit</div>
-            <p>Indexed 10,365 skills across 15 domains (9,033 OSS <code>SKILL.md</code> + 1,568 executable scripts + 1,332 Agensi MCP listings) from 87 repos. Added 9 zero-dependency Python engineering calculators (medical, electrical, PCB, mechanical, civil, carpentry, FFmpeg, mining, 3D PBR), sparse-checkout installer, and security scanner quarantining 114 flagged entries.</p>
+            <p>Indexed 10,365 skills across 15 categories (9,033 OSS <code>SKILL.md</code> + 1,568 executable scripts + 1,332 Agensi MCP listings) from 87 repos. Added 9 zero-dependency Python engineering calculators (medical, electrical, PCB, mechanical, civil, carpentry, FFmpeg, mining, 3D PBR), sparse-checkout installer, and security scanner quarantining 114 flagged entries.</p>
           </div>
           <div class="compact-card">
             <div class="entry-head">

@@ -723,12 +723,12 @@ export default function CVPage() {
           <div className="cv-compact-grid">
             <div className="cv-compact-card">
               <div className="cv-entry-head">
-                <span className="cv-entry-title">skill-ai &mdash; AI Agent Skills Library <a className="cv-inline-link" href="https://github.com/qsaiwolf/skill-ai" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a></span>
-                <span className="cv-entry-meta">10,365 Skills &middot; 15 Domains</span>
+                <span className="cv-entry-title">skill-ai &mdash; Skills Library <a className="cv-inline-link" href="https://github.com/qsaiwolf/skill-ai" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a></span>
+                <span className="cv-entry-meta">10,365 Skills &middot; 15 Categories</span>
               </div>
               <div className="cv-value-line">One audited FTS5 catalog replacing unvetted scattered agent scripts.</div>
               <div className="cv-tech-line">Python &middot; SQLite FTS5 &middot; Node CLI &middot; Supply-Chain Audit</div>
-              <p>Indexed 10,365 skills across 15 domains (9,033 OSS <code>SKILL.md</code> + 1,568 executable scripts + 1,332 Agensi MCP listings) from 87 repos. Added 9 zero-dependency Python engineering calculators (medical, electrical, PCB, mechanical, civil, carpentry, FFmpeg, mining, 3D PBR), sparse-checkout installer, and security scanner quarantining 114 flagged entries.</p>
+              <p>Indexed 10,365 skills across 15 categories (9,033 OSS <code>SKILL.md</code> + 1,568 executable scripts + 1,332 Agensi MCP listings) from 87 repos. Added 9 zero-dependency Python engineering calculators (medical, electrical, PCB, mechanical, civil, carpentry, FFmpeg, mining, 3D PBR), sparse-checkout installer, and security scanner quarantining 114 flagged entries.</p>
             </div>
             <div className="cv-compact-card">
               <div className="cv-entry-head">
