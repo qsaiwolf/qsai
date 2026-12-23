@@ -321,6 +321,24 @@ export default function CVPage() {
           margin-bottom: 0.3rem;
         }
 
+        .cv-value-line {
+          font-size: 0.79rem;
+          font-weight: 600;
+          color: #1e293b;
+          margin: 0.1rem 0 0.25rem 0;
+          line-height: 1.32;
+        }
+
+        .cv-value-line strong {
+          color: #1d4ed8;
+        }
+
+        .cv-compact-card .cv-value-line {
+          font-size: 0.74rem;
+          color: #1d4ed8;
+          margin: 0.15rem 0 0.2rem 0;
+        }
+
         .cv-tag-pill {
           display: inline-block;
           font-size: 0.62rem;
@@ -509,7 +527,7 @@ export default function CVPage() {
         <section className="cv-section">
           <h2 className="cv-sec-title">Executive Summary</h2>
           <p className="cv-summary">
-            Full-Stack Systems Architect and DevOps Engineer with 4+ years building production web, mobile, and infrastructure systems end to end. Delivered multi-app TypeScript monorepos, 3D WebGL medical imaging platforms, commercial Pterodactyl hosting suites, multi-database REST/GraphQL backends, custom authentication engines, and automated Linux/eBPF defense tooling. Focused on strict input validation, zero-downtime deployment, automated testing, and bilingual LTR/RTL engineering.
+            Full-Stack Systems Architect and DevOps Engineer with 4+ years across web, mobile, and infrastructure systems. Follows an architecture-first, AI-assisted engineering workflow: defines system design, database/API contracts, security standards, and deployment pipelines while directing AI coding agents to accelerate implementation, then reviews, audits, tests, and ships the final systems. Delivered TypeScript monorepos, 3D WebGL platforms, Pterodactyl suites, and Linux/eBPF defense tooling.
           </p>
           <div className="cv-metrics">
             <div className="cv-metric-card">
@@ -564,7 +582,7 @@ export default function CVPage() {
             </div>
             <div className="cv-skill-row">
               <span className="cv-skill-cat">Testing &amp; Specialized</span>
-              <span className="cv-skill-items">Vitest, Playwright, Node Test Runner, Biome, DICOM PS3.15, Tesseract OCR, Sharp, Draco/glTF, FSRS Spaced Repetition, pdf-lib, i18n RTL Parity</span>
+              <span className="cv-skill-items">Spec-Driven &amp; AI-Assisted Workflows, Code &amp; Security Review, Vitest, Playwright, Node Test Runner, Biome, DICOM PS3.15, Tesseract OCR, Draco/glTF, FSRS, pdf-lib, i18n RTL Parity</span>
             </div>
           </div>
         </section>
@@ -578,9 +596,9 @@ export default function CVPage() {
               <span className="cv-entry-meta">2021 &ndash; Present</span>
             </div>
             <ul className="cv-bullets">
-              <li>Built modular SaaS platforms, client dashboards, and Discord-to-Pterodactyl provisioning systems backed by Node.js, Next.js, Laravel, Prisma, PostgreSQL, and MySQL.</li>
-              <li>Engineered the commercial <strong>Slender Theme Suite</strong> for Pterodactyl Panel v1.11&ndash;v1.15, unifying 20+ add-on capabilities (themes, 2FA, Discord OAuth2, DNS automation, audit logs, RBAC, and marketplace) into one suite.</li>
-              <li>Standardized bilingual Arabic/English and 48-locale RTL engineering, WCAG AA contrast tokens, and single-port production launchers for constrained VPS and Pterodactyl containers.</li>
+              <li>Architected and reviewed modular SaaS platforms, client dashboards, and Discord-to-Pterodactyl provisioning systems using Node.js, Next.js, Laravel, Prisma, PostgreSQL, and MySQL.</li>
+              <li>Directed architecture, feature scoping, QA review, and security hardening for the commercial <strong>Slender Theme Suite</strong> (Pterodactyl v1.11&ndash;v1.15), unifying 20+ add-on capabilities into one product.</li>
+              <li>Standardized bilingual Arabic/English and 48-locale RTL specs, WCAG AA contrast tokens, and single-port production launchers for constrained VPS and Pterodactyl containers.</li>
             </ul>
           </div>
 
@@ -612,9 +630,10 @@ export default function CVPage() {
 
           <div className="cv-project-block featured">
             <div className="cv-entry-head">
-              <span className="cv-entry-title">PathoLens &mdash; Medical Imaging Atlas, 3D Anatomy Studio &amp; Diagnostic Platform <span className="cv-tag-pill">Monorepo</span></span>
-              <span className="cv-entry-meta">83 commits &middot; 23 test files &middot; Private</span>
+              <span className="cv-entry-title">PathoLens &mdash; Medical Imaging Platform &amp; 3D Anatomy Studio <span className="cv-tag-pill">Monorepo</span></span>
+              <span className="cv-entry-meta">3 Apps &middot; 14 APIs &middot; 23 Test Files &middot; Private</span>
             </div>
+            <div className="cv-value-line"><strong>Value Added:</strong> Unifies zero-PHI DICOM processing, interactive 3D anatomy, editorial review gating, and offline FSRS study into one multi-platform architecture.</div>
             <div className="cv-tech-line">Fastify 5 &middot; Next.js 15 &middot; React 19 &middot; Expo 53 / RN 0.79 &middot; Prisma / MySQL 8 &middot; Redis 7 &middot; Three.js / R3F &middot; Konva &middot; Turborepo &middot; MinIO / R2</div>
             <ul className="cv-bullets">
               <li><strong>Architecture:</strong> Built a pnpm + Turborepo monorepo unifying 3 apps (<code>api</code>, <code>web</code>, <code>mobile</code>) and 4 shared packages (<code>domain</code>, <code>i18n</code>, <code>tokens</code>, <code>validation</code>) across 14 bounded API modules with interactive Swagger/Scalar OpenAPI docs and a single-port production launcher.</li>
@@ -626,9 +645,10 @@ export default function CVPage() {
 
           <div className="cv-project-block featured">
             <div className="cv-entry-head">
-              <span className="cv-entry-title">Slender Theme Suite &mdash; Commercial Enterprise OS for Pterodactyl Panel <span className="cv-tag-pill">Commercial</span></span>
-              <span className="cv-entry-meta">92 commits &middot; 48 locales &middot; Private</span>
+              <span className="cv-entry-title">Slender Theme Suite &mdash; Pterodactyl Enterprise OS <span className="cv-tag-pill">Commercial</span></span>
+              <span className="cv-entry-meta">25 Subsystems &middot; 5 Themes &middot; 48 Locales &middot; Private</span>
             </div>
+            <div className="cv-value-line"><strong>Value Added:</strong> Consolidates 20+ paid Pterodactyl add-ons into one secure, 48-locale OS with RBAC, 2FA, DNS automation, and auditing.</div>
             <div className="cv-tech-line">Laravel / PHP 8.1&ndash;8.4 &middot; React &middot; TypeScript &middot; Blade &middot; AdminLTE &middot; Cloudflare DNS API &middot; Web Audio API &middot; MySQL &middot; CSS Logical RTL</div>
             <ul className="cv-bullets">
               <li><strong>5-in-1 Dual-Mode UI Engine:</strong> Built 5 signature themes (Nebula, Forge, Prism, Viper, Eclipse) with tailored Dark and Light formulations, 8 accent palettes plus custom HEX tokens, 9 canvas/shader login animations, a live <code>/admin/uiux</code> customizer with JSON preset import/export, and full AdminLTE + branded HTTP error page overhaul.</li>
@@ -640,9 +660,10 @@ export default function CVPage() {
 
           <div className="cv-project-block featured">
             <div className="cv-entry-head">
-              <span className="cv-entry-title">Athar Oman &mdash; Heritage Tourism, Multi-DB &amp; Security Platform <span className="cv-tag-pill">225 Tests</span></span>
-              <span className="cv-entry-meta">40 commits &middot; 23 test files &middot; Private</span>
+              <span className="cv-entry-title">Athar Oman &mdash; Multi-DB Tourism &amp; Security Platform <span className="cv-tag-pill">225 Tests</span></span>
+              <span className="cv-entry-meta">53 API Routes &middot; 4 DB Adapters &middot; 23 Test Files &middot; Private</span>
             </div>
+            <div className="cv-value-line"><strong>Value Added:</strong> Delivers portable multi-database architecture with a 12-pillar auth/security suite, zero-dependency SMTP engine, and self-healing container launcher.</div>
             <div className="cv-tech-line">Next.js 15 &middot; React 19 &middot; TypeScript &middot; Tailwind CSS v4 &middot; Zustand &middot; SQLite / PostgreSQL PostGIS / MySQL 8 Spatial &middot; Vitest &middot; Native SMTP</div>
             <ul className="cv-bullets">
               <li><strong>Multi-Database Clean Architecture:</strong> Engineered 53 RESTful API v1 route handlers, an interactive SVG map across 11 governorates and 13 villages, Haversine impact/carbon calculator, trip planner, offline emergency view, and swappable repository adapters for SQLite, PostgreSQL PostGIS (<code>ST_DWithin</code>/GIST), MySQL 8.0 Spatial, and In-Memory CI mode.</li>
@@ -653,9 +674,10 @@ export default function CVPage() {
 
           <div className="cv-project-block">
             <div className="cv-entry-head">
-              <span className="cv-entry-title">Masaea Booking System &mdash; Real-Time Event Hall Reservation Platform</span>
-              <span className="cv-entry-meta">67 commits &middot; Private</span>
+              <span className="cv-entry-title">Masaea Booking System &mdash; Real-Time Hall Reservations</span>
+              <span className="cv-entry-meta">SSE Live &middot; Dual Storage &middot; Cron &middot; Private</span>
             </div>
+            <div className="cv-value-line"><strong>Value Added:</strong> Eliminates double-booking conflicts via real-time SSE calendar sync, 24h auto-expiry cleanup, and UUID v4 WhatsApp magic-link confirmations.</div>
             <div className="cv-tech-line">Node.js &middot; Express 4 &middot; EJS &middot; Tailwind CSS v4 &middot; MySQL 8 / JSON Adapter &middot; SSE &middot; node-cron &middot; Helmet / CSRF / Winston</div>
             <ul className="cv-bullets">
               <li>Built interactive annual/monthly availability calendar with flexible slot modes (full day, evening, morning, custom hours), real-time push updates via Server-Sent Events (SSE), and automatic 24-hour negotiation timeout cleanup via <code>node-cron</code>.</li>
@@ -666,8 +688,9 @@ export default function CVPage() {
           <div className="cv-project-block">
             <div className="cv-entry-head">
               <span className="cv-entry-title">VeHosts Bot &amp; Hosting Management Platform</span>
-              <span className="cv-entry-meta">Turborepo Monorepo &middot; Private</span>
+              <span className="cv-entry-meta">2 Apps &middot; 8 Shared Pkgs &middot; Turborepo &middot; Private</span>
             </div>
+            <div className="cv-value-line"><strong>Value Added:</strong> Turns Discord into a self-service hosting control plane with automated Pterodactyl provisioning, power actions, and full ticket transcripts.</div>
             <div className="cv-tech-line">TypeScript &middot; Next.js &middot; Tailwind CSS &middot; discord.js &middot; Prisma &middot; PostgreSQL &middot; Pterodactyl API</div>
             <ul className="cv-bullets">
               <li>Unified a Discord automation bot and Next.js admin dashboard in a Turborepo monorepo with shared <code>database</code>, <code>pterodactyl</code>, <code>mailer</code>, and <code>logger</code> packages.</li>
@@ -701,48 +724,54 @@ export default function CVPage() {
             <div className="cv-compact-card">
               <div className="cv-entry-head">
                 <span className="cv-entry-title">skill-ai &mdash; AI Agent Skills Library <a className="cv-inline-link" href="https://github.com/qsaiwolf/skill-ai" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a></span>
-                <span className="cv-entry-meta">10,365 skills</span>
+                <span className="cv-entry-meta">10,365 Skills &middot; 15 Domains</span>
               </div>
+              <div className="cv-value-line">One audited FTS5 catalog replacing unvetted scattered agent scripts.</div>
               <div className="cv-tech-line">Python &middot; SQLite FTS5 &middot; Node CLI &middot; Supply-Chain Audit</div>
               <p>Indexed 10,365 skills across 15 domains (9,033 OSS <code>SKILL.md</code> + 1,568 executable scripts + 1,332 Agensi MCP listings) from 87 repos. Added 9 zero-dependency Python engineering calculators (medical, electrical, PCB, mechanical, civil, carpentry, FFmpeg, mining, 3D PBR), sparse-checkout installer, and security scanner quarantining 114 flagged entries.</p>
             </div>
             <div className="cv-compact-card">
               <div className="cv-entry-head">
                 <span className="cv-entry-title">Anti-DDoS Server Protection <a className="cv-inline-link" href="https://github.com/qsaiwolf/anti-ddos-server-protection" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a></span>
-                <span className="cv-entry-meta">14 commits</span>
+                <span className="cv-entry-meta">L3/L4/L7 &middot; Open Source</span>
               </div>
+              <div className="cv-value-line">Stops origin bypass and game UDP floods without paid proxy lock-in.</div>
               <div className="cv-tech-line">C (eBPF/XDP) &middot; iptables / ip6tables &middot; Bash &middot; Fail2ban &middot; WAF</div>
               <p>Open-source server-hardening toolkit combining Cloudflare-only HTTP/HTTPS iptables allowlisting, Layer 7 WAF/rate-limit rules, automated DDNS home-IP firewall updates for SSH, and a two-layer eBPF/XDP + game-specific iptables/Fail2ban shield framework (CS2, Minecraft, Rust, FiveM, Source, TeamSpeak 3).</p>
             </div>
             <div className="cv-compact-card">
               <div className="cv-entry-head">
                 <span className="cv-entry-title">Certbot Cloudflare Automation <a className="cv-inline-link" href="https://github.com/qsaiwolf/certbot-cloudflare-automation" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a></span>
-                <span className="cv-entry-meta">SSL / DNS-01</span>
+                <span className="cv-entry-meta">DNS-01 &middot; Open Source</span>
               </div>
+              <div className="cv-value-line">Zero-touch wildcard SSL issuance for firewalled and internal hosts.</div>
               <div className="cv-tech-line">Bash &middot; Let&rsquo;s Encrypt &middot; Cloudflare DNS API</div>
               <p>Automated SSL issuance and renewal workflow using DNS-01 validation for primary, multi-level wildcard subdomains, and internal/firewalled hosts with secured root-only credentials (<code>chmod 600</code>).</p>
             </div>
             <div className="cv-compact-card">
               <div className="cv-entry-head">
                 <span className="cv-entry-title">Tower Wars (Roblox)</span>
-                <span className="cv-entry-meta">148 Luau files &middot; Private</span>
+                <span className="cv-entry-meta">148 Luau &middot; 15 Locales &middot; Private</span>
               </div>
+              <div className="cv-value-line">Zero-asset procedural 60 FPS UI with automated overlap QA.</div>
               <div className="cv-tech-line">Luau &middot; Procedural UI &middot; Python QA &middot; 15 Locales</div>
               <p>Competitive tower-defense game featuring the procedural Citadel Obsidian UI system (zero external UI images), 15-language RTL parity, bot AI abilities, automated layout/overlap verification scripts, and Stylua/Selene CI standards.</p>
             </div>
             <div className="cv-compact-card">
               <div className="cv-entry-head">
                 <span className="cv-entry-title">decompiler-amxx (Lysis-Java Fork)</span>
-                <span className="cv-entry-meta">Bytecode RE &middot; Private</span>
+                <span className="cv-entry-meta">Java RE Fork &middot; Private</span>
               </div>
+              <div className="cv-value-line">Extends legacy AMX Mod X / SourcePawn bytecode recovery &amp; debugging.</div>
               <div className="cv-tech-line">Java &middot; Gradle &middot; SourcePawn / AMX Mod X</div>
               <p>Improved Java decompiler supporting dynamic array opcodes, tampered section-name tables, complex boolean logic chains, multidimensional/string arrays, float operators, and AMX Mod X plugin inspection.</p>
             </div>
             <div className="cv-compact-card">
               <div className="cv-entry-head">
                 <span className="cv-entry-title">Published AI Skills &amp; Portfolio <a className="cv-inline-link" href="https://qsai.vehosts.com" target="_blank" rel="noopener noreferrer">Live &nearr;</a></span>
-                <span className="cv-entry-meta">Agensi &middot; Next.js 16</span>
+                <span className="cv-entry-meta">2 Marketplace &middot; Public</span>
               </div>
+              <div className="cv-value-line">Packaged reusable engineering standards into monetized agent skills.</div>
               <div className="cv-tech-line">Agensi MCP &middot; Next.js 16 &middot; React 19 &middot; TypeScript</div>
               <p>Published commercial agent packages on Agensi (<a href="https://agensi.io/skills/qw-account-system-pro" target="_blank" rel="noopener noreferrer">QW Account System Pro</a>, <a href="https://agensi.io/skills/amxx-pawn-expert-decompiler" target="_blank" rel="noopener noreferrer">AMXX Pawn Expert &amp; Decompiler</a>) and built <a href="https://github.com/qsaiwolf/qsai" target="_blank" rel="noopener noreferrer">qsai.vehosts.com</a> with interactive CV, terminal preloader, and SEO cards.</p>
             </div>
@@ -757,12 +786,12 @@ export default function CVPage() {
             <div className="cv-mini-row" style={{ color: "#64748b" }}>3rd Year &middot; In Progress &middot; Hebron, Palestine</div>
           </div>
           <div>
-            <h2 className="cv-sec-title">Engineering Focus Areas</h2>
+            <h2 className="cv-sec-title">Methodology &amp; Focus Areas</h2>
             <div className="cv-mini-row">
-              <strong>Full-Stack Delivery:</strong> Monorepos, SaaS dashboards, real-time SSE/WebSockets, offline-first PWA &amp; mobile packs.
+              <strong>AI-Assisted Delivery:</strong> Architecture specs, multi-agent orchestration, code &amp; security review, QA gates (transparency: majority of recent codebases implemented via AI workflows under direct architectural review).
             </div>
             <div className="cv-mini-row">
-              <strong>Security &amp; Ops:</strong> Auth hardening, RBAC, audit trails, Linux/eBPF defense, self-healing CI/CD deployments.
+              <strong>Core Focus:</strong> Monorepos, RBAC/auth hardening, Linux/eBPF defense, self-healing CI/CD &amp; RTL systems.
             </div>
           </div>
           <div>

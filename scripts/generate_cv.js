@@ -275,11 +275,37 @@ const htmlContent = `<!DOCTYPE html>
     }
 
     .tech-line {
-      font-size: 6.7pt;
+      font-size: 6.6pt;
       color: var(--muted);
       font-family: "Cascadia Code", Consolas, ui-monospace, Menlo, monospace;
       margin-bottom: 1.5px;
       letter-spacing: -0.015em;
+    }
+
+    .value-line {
+      font-size: 7.15pt;
+      font-weight: 600;
+      color: var(--ink-soft);
+      margin-bottom: 2px;
+      line-height: 1.24;
+    }
+
+    .value-line strong {
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .page-2 .value-line {
+      font-size: 6.95pt;
+      margin-bottom: 1.5px;
+    }
+
+    .compact-card .value-line {
+      font-size: 6.65pt;
+      color: var(--accent);
+      font-weight: 600;
+      margin: 1px 0 1.5px 0;
+      line-height: 1.2;
     }
 
     .tag-pill {
@@ -316,50 +342,50 @@ const htmlContent = `<!DOCTYPE html>
 
     /* Page 2 balanced density */
     .page-2 section {
-      margin-bottom: 5.5px;
+      margin-bottom: 4.5px;
     }
     .page-2 .section-title {
-      margin-bottom: 3.5px;
+      margin-bottom: 3px;
     }
     .page-2 .project-block {
-      padding: 3.8px 7px;
-      margin-bottom: 4px;
+      padding: 3.2px 6.5px;
+      margin-bottom: 3.5px;
     }
     .page-2 ul.bullets {
       margin: 1px 0 0 12px;
     }
     .page-2 ul.bullets li {
-      font-size: 7.15pt;
-      line-height: 1.24;
-      margin-bottom: 1px;
+      font-size: 6.95pt;
+      line-height: 1.21;
+      margin-bottom: 0.8px;
     }
     .page-2 .entry-title {
-      font-size: 8.1pt;
+      font-size: 7.95pt;
     }
     .page-2 .entry-meta {
-      font-size: 7pt;
+      font-size: 6.65pt;
     }
     .page-2 .compact-grid {
-      gap: 4.5px;
+      gap: 4px;
     }
     .page-2 .compact-card {
-      padding: 3.5px 6px;
+      padding: 3px 5.5px;
     }
     .page-2 .compact-card .entry-title {
-      font-size: 7.55pt;
+      font-size: 7.35pt;
     }
     .page-2 .compact-card .tech-line {
-      font-size: 6.35pt;
-      margin-bottom: 1px;
+      font-size: 6.2pt;
+      margin-bottom: 0.8px;
     }
     .page-2 .compact-card p {
-      font-size: 6.85pt;
-      line-height: 1.24;
-      margin-top: 1px;
+      font-size: 6.65pt;
+      line-height: 1.2;
+      margin-top: 0.8px;
     }
     .page-2 .mini-row {
-      font-size: 7.1pt;
-      line-height: 1.26;
+      font-size: 6.95pt;
+      line-height: 1.23;
     }
 
     /* Project Cards */
@@ -461,7 +487,7 @@ const htmlContent = `<!DOCTYPE html>
       <section>
         <div class="section-title">Executive Summary</div>
         <p class="summary-text">
-          Full-Stack Systems Architect and DevOps Engineer with 4+ years building production web, mobile, and infrastructure systems end to end. Delivered multi-app TypeScript monorepos, 3D WebGL medical imaging platforms, commercial Pterodactyl hosting suites, multi-database REST/GraphQL backends, custom authentication engines, and automated Linux/eBPF defense tooling. Focused on strict input validation, zero-downtime deployment, automated testing, and bilingual LTR/RTL engineering.
+          Full-Stack Systems Architect and DevOps Engineer with 4+ years across web, mobile, and infrastructure systems. Follows an architecture-first, AI-assisted engineering workflow: defines system design, database/API contracts, security standards, and deployment pipelines while directing AI coding agents to accelerate implementation, then reviews, audits, tests, and ships the final systems. Delivered TypeScript monorepos, 3D WebGL platforms, Pterodactyl suites, and Linux/eBPF defense tooling.
         </p>
         <div class="metrics-strip">
           <div class="metric-card">
@@ -516,7 +542,7 @@ const htmlContent = `<!DOCTYPE html>
           </tr>
           <tr>
             <td class="skills-cat">Testing &amp; Specialized</td>
-            <td class="skills-val">Vitest, Playwright, Node Test Runner, Biome, DICOM PS3.15, Tesseract OCR, Sharp, Draco/glTF, FSRS Spaced Repetition, pdf-lib, i18n RTL Parity</td>
+            <td class="skills-val">Spec-Driven &amp; AI-Assisted Workflows, Code &amp; Security Review, Vitest, Playwright, Node Test Runner, Biome, DICOM PS3.15, Tesseract OCR, Draco/glTF, FSRS, pdf-lib, i18n RTL Parity</td>
           </tr>
         </table>
       </section>
@@ -530,9 +556,9 @@ const htmlContent = `<!DOCTYPE html>
             <span class="entry-meta">2021 &ndash; Present</span>
           </div>
           <ul class="bullets">
-            <li>Built modular SaaS platforms, client dashboards, and Discord-to-Pterodactyl provisioning systems backed by Node.js, Next.js, Laravel, Prisma, PostgreSQL, and MySQL.</li>
-            <li>Engineered the commercial <strong>Slender Theme Suite</strong> for Pterodactyl Panel v1.11&ndash;v1.15, unifying 20+ add-on capabilities (themes, 2FA, Discord OAuth2, DNS automation, audit logs, RBAC, and marketplace) into one suite.</li>
-            <li>Standardized bilingual Arabic/English and 48-locale RTL engineering, WCAG AA contrast tokens, and single-port production launchers for constrained VPS and Pterodactyl containers.</li>
+            <li>Architected and reviewed modular SaaS platforms, client dashboards, and Discord-to-Pterodactyl provisioning systems using Node.js, Next.js, Laravel, Prisma, PostgreSQL, and MySQL.</li>
+            <li>Directed architecture, feature scoping, QA review, and security hardening for the commercial <strong>Slender Theme Suite</strong> (Pterodactyl v1.11&ndash;v1.15), unifying 20+ add-on capabilities into one product.</li>
+            <li>Standardized bilingual Arabic/English and 48-locale RTL specs, WCAG AA contrast tokens, and single-port production launchers for constrained VPS and Pterodactyl containers.</li>
           </ul>
         </div>
 
@@ -564,9 +590,10 @@ const htmlContent = `<!DOCTYPE html>
 
         <div class="project-block featured">
           <div class="entry-head">
-            <span class="entry-title">PathoLens &mdash; Medical Imaging Atlas, 3D Anatomy Studio &amp; Diagnostic Platform <span class="tag-pill">Monorepo</span></span>
-            <span class="entry-meta">83 commits &middot; 23 test files &middot; Private</span>
+            <span class="entry-title">PathoLens &mdash; Medical Imaging Platform &amp; 3D Anatomy Studio <span class="tag-pill">Monorepo</span></span>
+            <span class="entry-meta">3 Apps &middot; 14 APIs &middot; 23 Test Files &middot; Private</span>
           </div>
+          <div class="value-line"><strong>Value Added:</strong> Unifies zero-PHI DICOM processing, interactive 3D anatomy, editorial review gating, and offline FSRS study into one multi-platform architecture.</div>
           <div class="tech-line">Fastify 5 &middot; Next.js 15 &middot; React 19 &middot; Expo 53/RN 0.79 &middot; Prisma/MySQL 8 &middot; Redis 7 &middot; Three.js/R3F &middot; Konva &middot; Turborepo &middot; R2/MinIO</div>
           <ul class="bullets">
             <li><strong>Architecture:</strong> Built a pnpm + Turborepo monorepo unifying 3 apps (<code>api</code>, <code>web</code>, <code>mobile</code>) and 4 shared packages (<code>domain</code>, <code>i18n</code>, <code>tokens</code>, <code>validation</code>) across 14 bounded API modules with interactive Swagger/Scalar OpenAPI docs and a single-port production launcher.</li>
@@ -599,9 +626,10 @@ const htmlContent = `<!DOCTYPE html>
 
         <div class="project-block featured">
           <div class="entry-head">
-            <span class="entry-title">Slender Theme Suite &mdash; Commercial Enterprise OS for Pterodactyl Panel <span class="tag-pill">Commercial</span></span>
-            <span class="entry-meta">92 commits &middot; 48 locales &middot; Private</span>
+            <span class="entry-title">Slender Theme Suite &mdash; Pterodactyl Enterprise OS <span class="tag-pill">Commercial</span></span>
+            <span class="entry-meta">25 Subsystems &middot; 5 Themes &middot; 48 Locales &middot; Private</span>
           </div>
+          <div class="value-line"><strong>Value Added:</strong> Consolidates 20+ paid Pterodactyl add-ons into one secure, 48-locale OS with RBAC, 2FA, DNS automation, and auditing.</div>
           <div class="tech-line">Laravel / PHP 8.1&ndash;8.4 &middot; React &middot; TypeScript &middot; Blade &middot; AdminLTE &middot; Cloudflare DNS &middot; Web Audio &middot; MySQL &middot; Logical RTL</div>
           <ul class="bullets">
             <li><strong>5-in-1 Dual-Mode UI Engine:</strong> Built 5 signature themes (Nebula, Forge, Prism, Viper, Eclipse) with tailored Dark and Light formulations, 8 accent palettes plus custom HEX tokens, 9 canvas/shader login animations, a live <code>/admin/uiux</code> customizer with JSON preset import/export, and full AdminLTE + branded HTTP error page overhaul.</li>
@@ -613,9 +641,10 @@ const htmlContent = `<!DOCTYPE html>
 
         <div class="project-block featured">
           <div class="entry-head">
-            <span class="entry-title">Athar Oman &mdash; Heritage Tourism, Multi-DB &amp; Security Platform <span class="tag-pill">225 Tests</span></span>
-            <span class="entry-meta">40 commits &middot; 23 test files &middot; Private</span>
+            <span class="entry-title">Athar Oman &mdash; Multi-DB Tourism &amp; Security Platform <span class="tag-pill">225 Tests</span></span>
+            <span class="entry-meta">53 API Routes &middot; 4 DB Adapters &middot; 23 Test Files &middot; Private</span>
           </div>
+          <div class="value-line"><strong>Value Added:</strong> Delivers portable multi-database architecture with a 12-pillar auth/security suite, zero-dependency SMTP engine, and self-healing container launcher.</div>
           <div class="tech-line">Next.js 15 &middot; React 19 &middot; TypeScript &middot; Tailwind v4 &middot; Zustand &middot; SQLite / PostGIS / MySQL 8 Spatial &middot; Vitest &middot; Native SMTP</div>
           <ul class="bullets">
             <li><strong>Multi-Database Clean Architecture:</strong> Engineered 53 RESTful API v1 route handlers, an interactive SVG map across 11 governorates and 13 villages, Haversine impact/carbon calculator, trip planner, offline emergency view, and swappable repository adapters for SQLite, PostgreSQL PostGIS (<code>ST_DWithin</code>/GIST), MySQL 8.0 Spatial, and In-Memory CI mode.</li>
@@ -626,9 +655,10 @@ const htmlContent = `<!DOCTYPE html>
 
         <div class="project-block">
           <div class="entry-head">
-            <span class="entry-title">Masaea Booking System &mdash; Real-Time Event Hall Reservation Platform</span>
-            <span class="entry-meta">67 commits &middot; Private</span>
+            <span class="entry-title">Masaea Booking System &mdash; Real-Time Hall Reservations</span>
+            <span class="entry-meta">SSE Live &middot; Dual Storage &middot; Cron &middot; Private</span>
           </div>
+          <div class="value-line"><strong>Value Added:</strong> Eliminates double-booking conflicts via real-time SSE calendar sync, 24h auto-expiry cleanup, and UUID v4 WhatsApp magic-link confirmations.</div>
           <div class="tech-line">Node.js &middot; Express 4 &middot; EJS &middot; Tailwind CSS v4 &middot; MySQL 8 / JSON Adapter &middot; SSE &middot; node-cron &middot; Helmet / CSRF / Winston</div>
           <ul class="bullets">
             <li>Built interactive annual/monthly availability calendar with flexible slot modes (full day, evening, morning, custom hours), real-time push updates via Server-Sent Events (SSE), and automatic 24-hour negotiation timeout cleanup via <code>node-cron</code>.</li>
@@ -639,8 +669,9 @@ const htmlContent = `<!DOCTYPE html>
         <div class="project-block">
           <div class="entry-head">
             <span class="entry-title">VeHosts Bot &amp; Hosting Management Platform</span>
-            <span class="entry-meta">Turborepo Monorepo &middot; Private</span>
+            <span class="entry-meta">2 Apps &middot; 8 Shared Pkgs &middot; Turborepo &middot; Private</span>
           </div>
+          <div class="value-line"><strong>Value Added:</strong> Turns Discord into a self-service hosting control plane with automated Pterodactyl provisioning, power actions, and full ticket transcripts.</div>
           <div class="tech-line">TypeScript &middot; Next.js &middot; Tailwind CSS &middot; discord.js &middot; Prisma &middot; PostgreSQL &middot; Pterodactyl API</div>
           <ul class="bullets">
             <li>Unified a Discord automation bot and Next.js admin dashboard in a Turborepo monorepo with shared <code>database</code>, <code>pterodactyl</code>, <code>mailer</code>, and <code>logger</code> packages.</li>
@@ -675,48 +706,54 @@ const htmlContent = `<!DOCTYPE html>
           <div class="compact-card">
             <div class="entry-head">
               <span class="entry-title">skill-ai &mdash; AI Agent Skills Library <a class="inline-link" href="https://github.com/qsaiwolf/skill-ai">GitHub &nearr;</a></span>
-              <span class="entry-meta">10,365 skills</span>
+              <span class="entry-meta">10,365 Skills &middot; 15 Domains</span>
             </div>
+            <div class="value-line">One audited FTS5 catalog replacing unvetted scattered agent scripts.</div>
             <div class="tech-line">Python &middot; SQLite FTS5 &middot; Node CLI &middot; Supply-Chain Audit</div>
             <p>Indexed 10,365 skills across 15 domains (9,033 OSS <code>SKILL.md</code> + 1,568 executable scripts + 1,332 Agensi MCP listings) from 87 repos. Added 9 zero-dependency Python engineering calculators (medical, electrical, PCB, mechanical, civil, carpentry, FFmpeg, mining, 3D PBR), sparse-checkout installer, and security scanner quarantining 114 flagged entries.</p>
           </div>
           <div class="compact-card">
             <div class="entry-head">
               <span class="entry-title">Anti-DDoS Server Protection <a class="inline-link" href="https://github.com/qsaiwolf/anti-ddos-server-protection">GitHub &nearr;</a></span>
-              <span class="entry-meta">14 commits</span>
+              <span class="entry-meta">L3/L4/L7 &middot; Open Source</span>
             </div>
+            <div class="value-line">Stops origin bypass and game UDP floods without paid proxy lock-in.</div>
             <div class="tech-line">C (eBPF/XDP) &middot; iptables / ip6tables &middot; Bash &middot; Fail2ban &middot; WAF</div>
             <p>Open-source server-hardening toolkit combining Cloudflare-only HTTP/HTTPS iptables allowlisting, Layer 7 WAF/rate-limit rules, automated DDNS home-IP firewall updates for SSH, and a two-layer eBPF/XDP + game-specific iptables/Fail2ban shield framework (CS2, Minecraft, Rust, FiveM, Source, TeamSpeak 3).</p>
           </div>
           <div class="compact-card">
             <div class="entry-head">
               <span class="entry-title">Certbot Cloudflare Automation <a class="inline-link" href="https://github.com/qsaiwolf/certbot-cloudflare-automation">GitHub &nearr;</a></span>
-              <span class="entry-meta">SSL / DNS-01</span>
+              <span class="entry-meta">DNS-01 &middot; Open Source</span>
             </div>
+            <div class="value-line">Zero-touch wildcard SSL issuance for firewalled and internal hosts.</div>
             <div class="tech-line">Bash &middot; Let&rsquo;s Encrypt &middot; Cloudflare DNS API</div>
             <p>Automated SSL issuance and renewal workflow using DNS-01 validation for primary, multi-level wildcard subdomains, and internal/firewalled hosts with secured root-only credentials (<code>chmod 600</code>).</p>
           </div>
           <div class="compact-card">
             <div class="entry-head">
               <span class="entry-title">Tower Wars (Roblox)</span>
-              <span class="entry-meta">148 Luau files &middot; Private</span>
+              <span class="entry-meta">148 Luau &middot; 15 Locales &middot; Private</span>
             </div>
+            <div class="value-line">Zero-asset procedural 60 FPS UI with automated overlap QA.</div>
             <div class="tech-line">Luau &middot; Procedural UI &middot; Python QA &middot; 15 Locales</div>
             <p>Competitive tower-defense game featuring the procedural Citadel Obsidian UI system (zero external UI images), 15-language RTL parity, bot AI abilities, automated layout/overlap verification scripts, and Stylua/Selene CI standards.</p>
           </div>
           <div class="compact-card">
             <div class="entry-head">
               <span class="entry-title">decompiler-amxx (Lysis-Java Fork)</span>
-              <span class="entry-meta">Bytecode RE &middot; Private</span>
+              <span class="entry-meta">Java RE Fork &middot; Private</span>
             </div>
+            <div class="value-line">Extends legacy AMX Mod X / SourcePawn bytecode recovery &amp; debugging.</div>
             <div class="tech-line">Java &middot; Gradle &middot; SourcePawn / AMX Mod X</div>
             <p>Improved Java decompiler supporting dynamic array opcodes, tampered section-name tables, complex boolean logic chains, multidimensional/string arrays, float operators, and AMX Mod X plugin inspection.</p>
           </div>
           <div class="compact-card">
             <div class="entry-head">
               <span class="entry-title">Published AI Skills &amp; Portfolio <a class="inline-link" href="https://qsai.vehosts.com">Live &nearr;</a></span>
-              <span class="entry-meta">Agensi &middot; Next.js 16</span>
+              <span class="entry-meta">2 Marketplace &middot; Public</span>
             </div>
+            <div class="value-line">Packaged reusable engineering standards into monetized agent skills.</div>
             <div class="tech-line">Agensi MCP &middot; Next.js 16 &middot; React 19 &middot; TypeScript</div>
             <p>Published commercial agent packages on Agensi (<a href="https://agensi.io/skills/qw-account-system-pro">QW Account System Pro</a>, <a href="https://agensi.io/skills/amxx-pawn-expert-decompiler">AMXX Pawn Expert &amp; Decompiler</a>) and built <a href="https://github.com/qsaiwolf/qsai">qsai.vehosts.com</a> with interactive CV, terminal preloader, and SEO cards.</p>
           </div>
@@ -731,12 +768,12 @@ const htmlContent = `<!DOCTYPE html>
           <div class="mini-row" style="color: var(--muted);">3rd Year &middot; In Progress &middot; Hebron, Palestine</div>
         </div>
         <div>
-          <div class="section-title">Engineering Focus Areas</div>
+          <div class="section-title">Methodology &amp; Focus Areas</div>
           <div class="mini-row">
-            <strong>Full-Stack Delivery:</strong> Monorepos, SaaS dashboards, real-time SSE/WebSockets, offline-first PWA &amp; mobile packs.
+            <strong>AI-Assisted Delivery:</strong> Architecture specs, multi-agent orchestration, code &amp; security review, QA gates (transparency: majority of recent codebases implemented via AI workflows under direct architectural review).
           </div>
           <div class="mini-row" style="margin-top: 1.5px;">
-            <strong>Security &amp; Ops:</strong> Auth hardening, RBAC, audit trails, Linux/eBPF defense, self-healing CI/CD deployments.
+            <strong>Core Focus:</strong> Monorepos, RBAC/auth hardening, Linux/eBPF defense, self-healing CI/CD &amp; RTL systems.
           </div>
         </div>
         <div>
